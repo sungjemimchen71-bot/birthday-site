@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For my babiiiwiiwiw😭💕💗💗🌷</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #0f0f0f;
+    color: #ffe4ec;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* floating hearts (soft + slow) */
+.heart {
+    position: fixed;
+    bottom: -10px;
+    color: rgba(255, 143, 171, 0.2);
+    animation: floatUp 10s linear infinite;
+    font-size: 14px;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0); opacity: 0; }
+    50% { opacity: 0.5; }
+    100% { transform: translateY(-100vh); opacity: 0; }
+}
+
+.container {
+    padding: 60px 20px;
+}
+
+h1 {
+    color: #ff9bb3;
+    text-shadow: 0 0 10px rgba(255, 155, 179, 0.3);
+}
+
+h2 {
+    color: #ffb3c6;
+}
+
+button {
+    background: linear-gradient(135deg, #ff8fab, #ffc2d1);
+    border: none;
+    padding: 15px 30px;
+    color: white;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-top: 20px;
+    box-shadow: 0 0 10px rgba(255, 143, 171, 0.3);
+}
+
+.card {
+    background: #1a1a1a;
+    padding: 25px;
+    margin: 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(255, 143, 171, 0.15);
+}
+
+img {
+    width: 90%;
+    max-width: 260px;
+    border-radius: 15px;
+    margin: 12px;
+    box-shadow: 0 0 12px rgba(255, 143, 171, 0.3);
+}
+
+.hidden {
+    display: none;
+}
+
+/* fade in */
+.fade {
+    animation: fadeIn 1.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(15px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Hey Poopsennn!!!😝💗</h1>
+<p>Me made something for you😝💗</p>
+
+<button onclick="startExperience()">Click here nowww poopsen😡</button>
+
+<!-- music -->
+<div id="music" class="hidden">
+<iframe width="0" height="0"
+src="https://www.youtube.com/embed/6nZ7p0WkW4k?start=45&autoplay=1"
+allow="autoplay">
+</iframe>
+</div>
+
+<div id="content" class="hidden fade">
+
+<div class="card">
+<h2>Happy Borrrrdayyyyyyyy!!💕💗💗💓🌷</h2>
+<p id="typedText"></p>
+</div>
+
+<h2>Our Memories ayoo like us toh we never took pictures together so idkk what to put rehhhh but yahhh these all put kiya😭💗💗🤣</h2>
+<p>Every moment with you feels like me is in a dream typesss like idkkk its goooddd😭💗</p>
+
+<img src="photo1.jpg">
+<img src="photo2.jpg">
+<img src="photo3.jpg">
+
+<div class="card">
+<h2>The reasons me lobbsss yowuuwuw 😭💗💕💓💓</h2>
+<p>
+1. Your smileeeeeeeeeeeee<br>
+2. Your laughhhhhhhhhhhhwhwhheehh<br>
+3. Everything about you me likesss toh my poopsennnnn😭💗
+</p>
+</div>
+  <div class="section card">
+            <h2>Open When 💭</h2>
+            <p>
+                <b>When you're sad:</b> Me will always be here for you okkkiii???💗💓<br><br>
+                <b>When you miss me:</b> Me misssesss you sooo much moroeoeoeee😞😞💓💗💗<br><br>
+                <b>When you can't sleep:</b> Think of us when you sleep okii?? u smoll little gorl😎🫶🏻😝
+            </p>
+        </div>
+
+<div class="card">
+<h2>Final Note for u😝💗🌷</h2>
+<p>I love you so much my baby like thank you so much for always being there for me and for always loving me🥹💗 you are my favourite person okiiiiii??😝💗💗💓💓💕🌷</p>
+</div>
+
+</div>
+
+</div>
+
+<script>
+function startExperience() {
+    document.getElementById("content").classList.remove("hidden");
+    document.getElementById("music").classList.remove("hidden");
+    typeText();
+}
+
+/* typing effect (only main message) */
+const message = "You mean so much more to me than I can ever explain my pretty little princesss😭💗💗💓💕💕";
+let i = 0;
+
+function typeText() {
+    if (i < message.length) {
+        document.getElementById("typedText").innerHTML += message.charAt(i);
+        i++;
+        setTimeout(typeText, 40);
+    }
+}
+
+/* floating hearts */
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "❤";
+    heart.style.left = Math.random() * 100 + "vw";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 10000);
+}
+
+setInterval(createHeart, 1200);
+</script>
+
+</body>
+</html>
